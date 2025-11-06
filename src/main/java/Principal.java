@@ -10,11 +10,11 @@ public class Principal {
                 "My love", 90, "dance", "swing"
         );
         Podcast podcast = new Podcast(
-                "Pod pah", 80, "Talkshow", "Igao"
+                "teste", 80, "Talkshow", ""
         );
 
         System.out.println(filme);
         System.out.println(musica);
-        System.out.println(podcast); //
+        System.out.println(podcast);
     }
 }

@@ -1,5 +1,5 @@
 public class Musica extends Comun{
-    private String ritmo;
+     String ritmo;
 
     public Musica(String titulo, int duracao, String genero, String ritmo) {
         super(titulo, duracao, genero);

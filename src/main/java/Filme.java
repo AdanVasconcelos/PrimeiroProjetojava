@@ -1,6 +1,6 @@
 public class Filme extends Comun {
 
-private String diretor;
+ String diretor;
 
     public Filme(String titulo, int duracao, String genero, String diretor) {
         super(titulo, duracao, genero);
@@ -17,4 +17,3 @@ private String diretor;
 
 
 }
-//

@@ -42,6 +42,7 @@ public abstract class Comun {
                 ", genero='" + genero + '\'' +
 
 
+
                 '}';
     }
 
